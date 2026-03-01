@@ -10,6 +10,7 @@ export * from './models/Banners';
 export * from './models/BannersDismiss';
 export * from './models/CalendarEvent';
 export * from './models/CustomSounds';
+export * from './models/CustomMentions';
 export * from './models/CustomUserStatus';
 export * from './models/EmailInbox';
 export * from './models/EmailMessageHistory';

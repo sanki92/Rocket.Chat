@@ -7,6 +7,7 @@ export * from './models/IBaseUploadsModel';
 export * from './models/ICannedResponseModel';
 export * from './models/ICredentialTokensModel';
 export * from './models/ICustomSoundsModel';
+export * from './models/ICustomMentionsModel';
 export * from './models/ICustomUserStatusModel';
 export * from './models/IEmailInboxModel';
 export * from './models/IEmailMessageHistoryModel';

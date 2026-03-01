@@ -24,6 +24,7 @@ export * from './IRole';
 export * from './IIntegration';
 export * from './IIntegrationHistory';
 export * from './ICustomSound';
+export * from './ICustomMention';
 export * from './ICloud';
 export * from './IServerEvent';
 export * from './IRocketChatAssets';

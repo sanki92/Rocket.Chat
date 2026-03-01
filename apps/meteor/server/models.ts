@@ -13,6 +13,7 @@ import {
 	CredentialTokensRaw,
 	CronHistoryRaw,
 	CustomSoundsRaw,
+	CustomMentionsRaw,
 	CustomUserStatusRaw,
 	EmailInboxRaw,
 	EmailMessageHistoryRaw,
@@ -95,6 +96,7 @@ registerModel('ICallHistoryModel', new CallHistoryRaw(db));
 registerModel('ICredentialTokensModel', new CredentialTokensRaw(db));
 registerModel('ICronHistoryModel', new CronHistoryRaw(db));
 registerModel('ICustomSoundsModel', new CustomSoundsRaw(db));
+registerModel('ICustomMentionsModel', new CustomMentionsRaw(db));
 registerModel('ICustomUserStatusModel', new CustomUserStatusRaw(db));
 registerModel('IEmailInboxModel', new EmailInboxRaw(db));
 registerModel('IEmailMessageHistoryModel', new EmailMessageHistoryRaw(db));

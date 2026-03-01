@@ -13,6 +13,7 @@ import type { ChatEndpoints } from './v1/chat';
 import type { CloudEndpoints } from './v1/cloud';
 import type { CommandsEndpoints } from './v1/commands';
 import type { CustomUserStatusEndpoints } from './v1/customUserStatus';
+import type { CustomMentionsEndpoints } from './v1/custom-mentions';
 import type { DirectoryEndpoint } from './v1/directory';
 import type { ImEndpoints, DmEndpoints } from './v1/dm';
 import type { E2eEndpoints } from './v1/e2e';
@@ -55,6 +56,7 @@ export interface Endpoints
 		CloudEndpoints,
 		CommandsEndpoints,
 		CustomUserStatusEndpoints,
+		CustomMentionsEndpoints,
 		DmEndpoints,
 		DirectoryEndpoint,
 		EmojiCustomEndpoints,

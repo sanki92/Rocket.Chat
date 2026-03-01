@@ -7,6 +7,7 @@ import type {
 	ICannedResponseModel,
 	ICredentialTokensModel,
 	ICustomSoundsModel,
+	ICustomMentionsModel,
 	ICustomUserStatusModel,
 	IEmailInboxModel,
 	IEmailMessageHistoryModel,
@@ -88,6 +89,7 @@ import {
 	TeamMemberRaw,
 	MessagesRaw,
 	LivechatInquiryRaw,
+	CustomMentionsRaw,
 	LivechatDepartmentAgentsRaw,
 	PermissionsRaw,
 	LoginServiceConfigurationRaw,
@@ -134,6 +136,7 @@ export const CallHistory = proxify<ICallHistoryModel>('ICallHistoryModel');
 export const CannedResponse = proxify<ICannedResponseModel>('ICannedResponseModel');
 export const CredentialTokens = proxify<ICredentialTokensModel>('ICredentialTokensModel');
 export const CustomSounds = proxify<ICustomSoundsModel>('ICustomSoundsModel');
+export const CustomMentions = proxify<ICustomMentionsModel>('ICustomMentionsModel');
 export const CustomUserStatus = proxify<ICustomUserStatusModel>('ICustomUserStatusModel');
 export const EmailInbox = proxify<IEmailInboxModel>('IEmailInboxModel');
 export const EmailMessageHistory = proxify<IEmailMessageHistoryModel>('IEmailMessageHistoryModel');
@@ -239,4 +242,5 @@ export function registerServiceModels(db: Db, trash?: Collection<RocketChatRecor
 	registerModel('ILivechatVisitorsModel', () => new LivechatVisitorsRaw(db));
 	registerModel('IAbacAttributesModel', () => new AbacAttributesRaw(db));
 	registerModel('IServerEventsModel', () => new ServerEventsRaw(db));
+	registerModel('ICustomMentionsModel', () => new CustomMentionsRaw(db));
 }
